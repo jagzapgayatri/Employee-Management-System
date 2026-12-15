@@ -4,10 +4,11 @@
 Employee Management System
 
 ## Team Members
-1. Student Name - Roll Number
-2. Student Name - Roll Number
-3. Student Name - Roll Number
-4. Student Name - Roll Number
+1. Mayuri Ghodake - 11
+2. Payal Gonate - 12
+3. Aditi Gore - 13
+4. Gayatri Jagzap - 14
+5. Sakshi Kolhe - 15
 
 ## Project Description
 The Employee Management System is a web application designed to help organizations manage employee information efficiently. The system allows administrators to add, update, delete, and view employee records. It helps maintain employee details such as name, ID, department, designation, salary, contact information, and joining date.
