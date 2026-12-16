@@ -6,11 +6,8 @@ Employee Management System
 ## Team Members
 1. Mayuri Ghodake - 11
 2. Payal Gonate - 12
-
 3. Aditi Gore- 13
-
 4.Gayatri Jagzap - 14
-
 5.Sakshi Kolhe - 15
 
 ## Project Description
